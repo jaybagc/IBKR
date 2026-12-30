@@ -1,0 +1,22 @@
+# Implementation slices
+
+Search by ID, date, feature or file. Dates use America/Los_Angeles. The filename keeps the date work started. Each record tracks when code landed and where it shipped.
+
+## Index
+
+
+## How to record a change
+
+For each implementation slice, check docs/slices/README.md for related work. Create or update a dated Markdown record in docs/slices/ and link it from that index. Use YYYY-MM-DD-ID-short-title.md with the Pacific start date. Record the goal, requirements, decisions, affected paths, actual implementation date, commit or PR links, tests, limitations and separate preview and production dates when applicable. Keep planned work distinct from verified outcomes. Preserve older records. Update the record with the change and include it in authorized commits and pushes. Never include secrets, private data or raw chat transcripts. In new repositories establish this convention in AGENTS.md on the first slice.
+
+Use a stable ID in the record, commit subject and PR. For changes spanning repositories, link the related records when visibility permits. Follow repository file allowlists and review each new path. If the code and record share a commit, use the ID to locate it in Git history and add the permalink at the next status update. Record deployments separately from merges.
+
+## Record template
+
+- ID and title
+- Started, implemented, preview, production (date each independently, use pending or unknown where appropriate)
+- Problem and intended behavior
+- Decisions, scope and affected files
+- Branch, implementation commits or PR, related slices
+- Acceptance checks, actual results, gaps and rollback if deployed
+- Dated updates and next action
