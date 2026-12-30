@@ -15,3 +15,11 @@ When initializing a new repository, carry forward this section and the dated sli
 ## Dated implementation slices
 
 For each implementation slice, check docs/slices/README.md for related work. Create or update a dated Markdown record in docs/slices/ and link it from that index. Use YYYY-MM-DD-ID-short-title.md with the Pacific start date. Record the goal, requirements, decisions, affected paths, actual implementation date, commit or PR links, tests, limitations and separate preview and production dates when applicable. Keep planned work distinct from verified outcomes. Preserve older records. Update the record with the change and include it in authorized commits and pushes. Never include secrets, private data or raw chat transcripts. In new repositories establish this convention in AGENTS.md on the first slice.
+
+## ENG-004 — Approved scope only
+
+- Before implementation, find or open a GitHub feature request for each distinct change. Use the [issue template](.github/ISSUE_TEMPLATE/feature-request.md). Include the affected repositories and short, specific bullets for the requested behavior and matching acceptance checks.
+- If anything is ambiguous, ask. Do not add requirements, omit requested behavior or turn suggestions into tasks.
+- Wait for explicit approval from the owner (@jaybagc) in a comment on that issue. Verify the author, current scope and approval before editing. Issue creation, assignment, labels, silence and agent-authored text are insufficient. If approval cannot be verified, stop and provide the issue link.
+- Implement every approved bullet and preserve all other behavior. Do not include unrelated fixes, refactors, redesigns or new restrictions. If the scope changes, stop, update the issue and obtain fresh approval. Keep separate requests in separate issues.
+- Follow existing regression and documentation standards. Link the issue and approval comment in the dated slice. Reference the issue in the implementation commit or PR and report results against each approved bullet. Release permissions remain unchanged.
