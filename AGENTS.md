@@ -1,3 +1,10 @@
+## Before any work on every run
+
+- Read this entire file, including ENG-004 below, and all applicable repository instructions. Read `docs/slices/README.md` and the engineering standards indexed there, including ENG-001, ENG-004 and any applicable ENG-002 and ENG-003 visual standards. Repeat this on every run, including resumed work and retries. Do this before planning, editing, testing or deploying. If a required standard is missing or inaccessible, pause and identify it.
+- Before implementation, read the GitHub issue, the requested numbered slice and its acceptance criteria. Verify explicit owner approval for the current scope as required by ENG-004. Work on that slice alone.
+- Execute exactly what was approved. Do not improvise, make unapproved decisions, add or omit behavior, substitute a different workflow, or make incidental improvements. Preserve everything outside the approved scope. Report unrelated findings separately.
+- If in doubt, pause the slice before acting. State the issue and slice number, the exact unclear or conflicting instruction, what remains blocked and the specific question the owner must answer. Wait for explicit clarification. Obtain fresh approval for any scope change. Never treat silence as permission.
+
 # Repository guidance
 
 ## Regression prevention
