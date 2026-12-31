@@ -4,6 +4,7 @@ Search by ID, date, feature or file. Dates use America/Los_Angeles. The filename
 
 ## Index
 
+- 2026-12-31 [ENG-004 · Preview review handoff](./2026-12-31-ENG-004-preview-review-handoff.md)
 - 2026-12-31 [ENG-004 · Commit receipts](./2026-12-31-ENG-004-commit-receipts.md)
 
 - 2026-12-30 [ENG-004 · Multi-slice approval](./2026-12-30-ENG-004-multi-slice-approval.md)
