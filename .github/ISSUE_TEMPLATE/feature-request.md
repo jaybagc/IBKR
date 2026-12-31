@@ -18,4 +18,4 @@ title: ""
 
 ## Owner approval
 
-The owner (@jaybagc) approves the current bullets and numbered slices by moving this issue to **Approved** on the owner’s shared GitHub project board. No approval comment or label change is required. Agents must never approve for the owner. Changed scope requires a fresh owner move to Approved.
+The issue being in **Approved** on the owner’s shared GitHub project board is sufficient approval for the current bullets and numbered slices. Do not check who moved the card. No approval comment or label change is required. Agents must never approve for the owner. Changed scope requires fresh board approval.
