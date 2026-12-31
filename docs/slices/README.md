@@ -4,6 +4,7 @@ Search by ID, date, feature or file. Dates use America/Los_Angeles. The filename
 
 ## Index
 
+- 2026-12-30 [ENG-004 · Board approval](./2026-12-30-ENG-004-board-approval.md)
 - 2026-12-29 [ENG-004 · Approved scope only](./2026-12-29-ENG-004-approved-scope.md)
 - 2026-12-29 [ENG-001 · Regression prevention](./2026-12-29-ENG-001-regression-prevention.md)
 
@@ -15,7 +16,7 @@ Use a stable ID in the record, commit subject and PR. For changes spanning repos
 
 ## Record template
 
-- ENG-004 — Feature request URL, owner approval comment URL and approved bullets
+- ENG-004 — Issue, project item, evidence of the owner’s move to Approved, approved bullets and numbered slices (keep private evidence in the owner’s private record)
 - ID and title
 - Started, implemented, preview, production (date each independently, use pending or unknown where appropriate)
 - Problem and intended behavior
