@@ -4,6 +4,7 @@ Search by ID, date, feature or file. Dates use America/Los_Angeles. The filename
 
 ## Index
 
+- 2026-12-30 [ENG-004 · Approval label sync](./2026-12-30-ENG-004-approval-label-sync.md)
 - 2026-12-30 [ENG-004 · Board approval](./2026-12-30-ENG-004-board-approval.md)
 - 2026-12-29 [ENG-004 · Approved scope only](./2026-12-29-ENG-004-approved-scope.md)
 - 2026-12-29 [ENG-001 · Regression prevention](./2026-12-29-ENG-001-regression-prevention.md)
