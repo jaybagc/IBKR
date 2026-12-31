@@ -4,6 +4,7 @@ Search by ID, date, feature or file. Dates use America/Los_Angeles. The filename
 
 ## Index
 
+- 2026-12-30 [ENG-004 · Multi-slice approval](./2026-12-30-ENG-004-multi-slice-approval.md)
 - 2026-12-30 [ENG-004 · Cloudpulse board cutover](./2026-12-30-ENG-004-cloudpulse-cutover.md)
 - 2026-12-30 [ENG-004 · Issue lifecycle](./2026-12-30-ENG-004-issue-lifecycle.md)
 - 2026-12-30 [ENG-004 · Board status only](./2026-12-30-ENG-004-board-status-only.md)
